@@ -1,3 +1,4 @@
+#Yuan Miguel S. Manago
 class Playlist:
 
     def __init__(self, name: str):
