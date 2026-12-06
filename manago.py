@@ -1,4 +1,6 @@
-#Yuan Miguel S. Manago
+#Yuan Miguel S. Manago of 9 - Arayat
+
+
 class Playlist:
 
     def __init__(self, name: str):
