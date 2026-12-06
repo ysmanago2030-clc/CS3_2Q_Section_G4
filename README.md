@@ -1,7 +1,7 @@
 # CS3_2Q_Section_G4
 
 ### **Yuan Miguel Manago**
-student, tuff
+#7 of 9-Arayat, i love my group members
 
 ### **Francio Xian G. Maniquis**
 #8 of 9-Arayat, i love protein
