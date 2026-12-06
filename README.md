@@ -4,7 +4,6 @@
 #7 of 9-Arayat, i love my group members
 
 ### **Francio Xian G. Maniquis**
-#8 of 9-Arayat, i love protein
-
+#8 of 9-Arayat, Thanks
 ### **Jonas C. Miranda**
 #9 of 9-Arayat THE 402nd
